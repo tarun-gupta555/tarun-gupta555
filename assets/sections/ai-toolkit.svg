@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="44" viewBox="0 0 800 44" role="img" aria-label="Tech Stack and Tools">
+  <style>
+    .bolt { stroke-dasharray: 45 260; animation: surge 2.2s linear infinite; }
+    .arc { animation: zap 1.6s ease-in-out infinite; }
+    .node { animation: spark 2.2s ease-in-out infinite; }
+    @keyframes surge { 0% { stroke-dashoffset: 305; } 100% { stroke-dashoffset: 0; } }
+    @keyframes zap { 0%, 65%, 100% { opacity: 0.2; } 72%, 88% { opacity: 1; } }
+    @keyframes spark { 0%, 60%, 100% { r: 2.8; fill: #DC2626; } 75% { r: 4.5; fill: #FCA5A5; } }
+  </style>
+  <defs>
+    <filter id="redGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#redGlow)">
+    <path d="M 40,22 L 110,22 L 118,16 L 126,28 L 134,22 L 268,22" stroke="#7F1D1D" stroke-width="1.5" fill="none" opacity="0.55" />
+    <path d="M 760,22 L 690,22 L 682,16 L 674,28 L 666,22 L 532,22" stroke="#7F1D1D" stroke-width="1.5" fill="none" opacity="0.55" />
+
+    <path class="bolt" d="M 40,22 L 110,22 L 118,16 L 126,28 L 134,22 L 268,22" stroke="#EF4444" stroke-width="2.2" fill="none" stroke-linecap="round" />
+    <path class="bolt" d="M 760,22 L 690,22 L 682,16 L 674,28 L 666,22 L 532,22" stroke="#EF4444" stroke-width="2.2" fill="none" stroke-linecap="round" />
+
+    <circle class="node" cx="268" cy="22" r="2.8" fill="#EF4444" />
+    <circle class="node" cx="532" cy="22" r="2.8" fill="#EF4444" />
+    <path class="arc" d="M 263,15 L 268,22 L 262,29 M 537,15 L 532,22 L 538,29" stroke="#FCA5A5" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  </g>
+
+  <text x="400" y="27" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;,&#39;SFMono-Regular&#39;,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="3.5" fill="#9CA3AF">TECH STACK &amp; TOOLS</text>
+</svg>
